@@ -6,7 +6,7 @@ Plans:
     - 2d, 3d ...
     - `_repr_html_`
     - Manual rebin (v2)
-    - `repr(h)` run out of window
+    - textwrapper cannot new a line
 * Support 1D circular (plot and repr)
 * Drop fig from 1d, 2d plots
 * Use mplhep for 1d, 2d plots core algorithm
