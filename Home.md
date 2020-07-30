@@ -7,7 +7,7 @@ Plans:
     - `_repr_html_`
     - Manual rebin (v2)
     - textwrapper cannot new a line
-* Support 1D circular (plot and repr)
+* Support 1D circular (plot and repr) ✅
 * Drop fig from 1d, 2d plots
 * Use mplhep for 1d, 2d plots core algorithm
     - Update mplhep for label instead of title (and/or temporary addition of .title)
