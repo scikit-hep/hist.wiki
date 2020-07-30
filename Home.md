@@ -3,7 +3,7 @@ Welcome to the hist wiki!
 Plans:
 
 * Work on repr
-    - 2d, 3d ...
+    - 2d, 3d ... ✅
     - `_repr_html_`
     - Manual rebin (v2)
     - textwrapper cannot new a line
