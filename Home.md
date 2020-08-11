@@ -35,3 +35,5 @@ Docs:
 * Section on Indexing: Complex and regular
 * Move plotting to it's own page
 * Transforms, etc. from boost-histogram
+* Development: can be in `.github/CONTRIBUTING.md`, and linked into docs
+* Add API
