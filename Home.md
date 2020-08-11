@@ -13,5 +13,6 @@ Plans:
 * Use mplhep for 1d, 2d plots core algorithm
     - Update mplhep for label instead of title (and/or temporary addition of .title)
     - Update uproot4 to set label instead of title
+    - Mplhep plot at 90 degrees
 * Use 1d, 2d plots in plot_pull, plot2d_full core (3-4 lines replaced with .plot)
 * Look at replacing fitter with iMinuit - make optional if can't replace
