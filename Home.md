@@ -18,8 +18,19 @@ Plans:
 * Look at replacing fitter with iMinuit - make optional if can't replace
 
 Henry:
+
 * Example of html repr
 * PR mplhep: label
 * PR mplhep: rotate
 * PR mplhep: circular
 * Try different fitter
+
+Docs:
+
+* Installation contents -> Development
+(Install should just say something like "pip install hist", maybe give advice about virtual environments.
+* Axis: examples of names (like in AxesTuple)
+* Axis: New histogram with axes (and move box 4 up)
+* Storage: Use `hist.storage.*`
+* Section on Indexing: Complex and regular
+* Transforms, etc. from boost-histogram
