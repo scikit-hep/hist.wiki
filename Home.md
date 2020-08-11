@@ -33,4 +33,5 @@ Docs:
 * Axis: New histogram with axes (and move box 4 up)
 * Storage: Use `hist.storage.*`
 * Section on Indexing: Complex and regular
+* Move plotting to it's own page
 * Transforms, etc. from boost-histogram
