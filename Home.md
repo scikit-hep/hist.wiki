@@ -16,6 +16,7 @@ Plans:
     - Mplhep plot at 90 degrees
 * Use 1d, 2d plots in plot_pull, plot2d_full core (3-4 lines replaced with .plot)
 * Look at replacing fitter with iMinuit - make optional if can't replace
+* Add change log and create a new notebook -- "what's new in hist"
 
 Henry:
 
