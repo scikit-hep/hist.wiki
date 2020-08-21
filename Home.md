@@ -21,10 +21,3 @@ Henry:
 * PR mplhep: rotate
 * PR mplhep: circular
 * Try different fitter
-
-Docs:
-
-* Move plotting to it's own page
-* Transforms, etc. from boost-histogram
-* Development: can be in `.github/CONTRIBUTING.md`, and linked into docs
-* Add API
