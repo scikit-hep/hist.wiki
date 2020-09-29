@@ -11,3 +11,8 @@ Henry:
 
 * PR mplhep: circular
 * Try different fitter
+
+Nino:
+
+* Documentation update
+* Paramterize the tests
