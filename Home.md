@@ -15,3 +15,4 @@ Henry:
 Nino:
 
 * Paramterize the tests
+* Explore Conda-forge
