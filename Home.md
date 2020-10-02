@@ -14,5 +14,4 @@ Henry:
 
 Nino:
 
-* Documentation update
 * Paramterize the tests
